@@ -1,0 +1,9 @@
+body { font: 18px/1.5 system-ui, sans-serif; background: #f3f5f8; color: #202735; }
+main { max-width: 720px; margin: 40px auto; padding: 28px; background: white; border-radius: 12px; }
+nav { display: flex; gap: 20px; border-bottom: 1px solid #ddd; padding-bottom: 16px; }
+a { color: #2459a6; }
+label, input, textarea { display: block; }
+input, textarea { width: 100%; box-sizing: border-box; padding: 8px; }
+textarea { min-height: 120px; }
+button { padding: 10px 16px; cursor: pointer; }
+.error { color: #a21d28; }

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>{{ opinion.title }}</h1>
+    <p>{{ opinion.text }}</p>
+    <p>Опубликовано {{ opinion.timestamp.strftime('%d.%m.%Y %H:%M') }}</p>
+    {% if opinion.source %}
+        <a href="{{ opinion.source }}" rel="noopener noreferrer">Подробный обзор</a>
+    {% endif %}
+{% endblock %}

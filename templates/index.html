@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Что посмотреть?</h1>
+    {% if opinion %}
+        <h2><a href="{{ url_for('opinion_view', opinion_id=opinion.id) }}">{{ opinion.title }}</a></h2>
+        <p>{{ opinion.text }}</p>
+        <a href="{{ url_for('index_view') }}">Другое мнение</a>
+    {% else %}
+        <p>Пока нет мнений. Добавьте первое.</p>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Добавить мнение</h1>
+    <form method="post">
+        {{ form.hidden_tag() }}
+        {% for field in [form.title, form.text, form.source] %}
+            <p>{{ field.label }} {{ field() }}</p>
+            {% for error in field.errors %}<p class="error">{{ error }}</p>{% endfor %}
+        {% endfor %}
+        <button type="submit">Опубликовать</button>
+    </form>
+{% endblock %}
